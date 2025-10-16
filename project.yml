@@ -1,0 +1,22 @@
+name: ReleaCM
+options:
+  minimumXcodeGenVersion: 2.38.0
+targets:
+  ReleaCM:
+    type: application
+    platform: iOS
+    deploymentTarget: "16.0"
+    sources:
+      - path: .
+        excludes:
+          - .github
+          - Scripts
+    bundleId: com.alin.releacm
+    settings:
+      BASE_SDK: iphoneos
+      INFOPLIST_FILE: Info.plist
+      PRODUCT_NAME: ReleaCM
+      SWIFT_VERSION: 5.9
+      IPHONEOS_DEPLOYMENT_TARGET: 16.0
+    scheme:
+      testTargets: []
